@@ -328,11 +328,11 @@ function createTextGlitter(animateFromBurst = true) {
   const yearSize = Math.min(185, Math.max(85, W * 0.2));
 
   const wishPts = sampleTextPoints(
-    wish,
-    `400 ${wishSize}px "Great Vibes", cursive`,
+    "Happy New Year",
+    `400 ${wishSize}px "Great Vibes", Georgia, cursive`,
     H * 0.27,
-    Math.max(4, Math.floor(W / 260)),
-    "#fff6ef"
+    step,
+    "#ff3b5c" // Rouge vif (ou "#ff0000" pour un rouge pur)
   );
 
   const yearPts = sampleTextPoints(
